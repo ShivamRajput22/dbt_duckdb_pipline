@@ -1,3 +1,4 @@
+
 name: analytics
 version: '0.1.0'
 config-version: 2
@@ -16,3 +17,6 @@ clean-targets:
 
 models:
   +materialized: table
+  +persist_docs:
+    relation: true
+    columns: true

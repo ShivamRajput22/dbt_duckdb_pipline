@@ -1,0 +1,67 @@
+
+models:
+  - name: job_postings
+    description: "Cleaned postings;"
+    config:
+     persist_docs:
+      relations: true
+      columns: true
+      materialized: table
+    columns:
+      - name: job_id
+        description: "The scraper's posting id; re-scraped postings"
+
+      - name: job_title
+        description: "Posting title as scraped; blank on the scrape"
+
+      - name: company_name
+        description: "Employer name as scraped."
+
+      - name: job_location
+        description: "Posting location as scraped."
+
+      - name: job_via
+        description: "Posting platform as scraped ('via LinkedIn')"
+
+      - name: job_schedule_type
+        description: "Schedule as posted; null when the posting"
+
+      - name: job_work_from_home
+        description: "True when the posting is flagged remote."
+
+      - name: search_date
+        description: "Scrape day."
+
+      - name: search_term
+        description: "Role the scraper searched for."
+
+
+
+  - name: jobs_per_month
+    description: "Monthly job postings grouped by role."
+    config:
+     persist_docs:
+      relations: true
+      columns: true
+    columns:
+      - name: month
+        description: "Month of the job posting."
+
+      - name: role
+        description: "Job search term or role."
+
+      - name: job_postings
+        description: "Total number of job postings for each role and month."
+      
+  - name: top_locations
+    description: Top 10 locations by posting count.
+    config:
+     persist_docs:
+      relations: true
+      columns: true
+    columns:
+      - name: job_location
+        description: "Posting location; the grain."
+
+      - name: postings
+        description: Postings counted for the location.
