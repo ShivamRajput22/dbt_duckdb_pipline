@@ -1,0 +1,10 @@
+{
+  "python.defaultInterpreterPath": "${workspaceFolder}/.venv",
+  "python.terminal.activateEnvironment": true,
+  "python-envs.terminal.autoActivationType": "command",
+  "terminal.integrated.env.windows": {
+    "DBT_PROJECT_DIR": "${workspaceFolder}/analytics",
+    "DBT_PROFILES_DIR": "${workspaceFolder}/analytics",
+    "DUCKDB_PATH": "${workspaceFolder}/data/dev.duckdb"
+  }
+}

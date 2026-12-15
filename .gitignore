@@ -1,0 +1,54 @@
+# Python environments and tooling
+.venv/
+venv/
+env/
+.env/
+**/pyvenv.cfg
+__pycache__/
+*.py[cod]
+*.egg-info/
+.pytest_cache/
+.mypy_cache/
+.ruff_cache/
+.uv-cache/
+build/
+dist/
+.coverage*
+htmlcov/
+
+# Credentials and local configuration
+.env
+.env.*
+!.env.example
+.aws/
+.dbt/
+profiles.yml
+*.pem
+*.key
+credentials*.json
+secrets*.yml
+
+# Local data and databases
+data/*
+!data/.gitkeep
+*.duckdb*
+*.db
+*.db-wal
+*.db-shm
+*.sqlite*
+
+# dbt artifacts
+target/
+dbt_packages/
+logs/
+*.log
+docs/
+.user.yml
+
+# Editor and operating system
+.vscode/*
+!.vscode/settings.json
+!.vscode/extensions.json
+.idea/
+.DS_Store
+Thumbs.db

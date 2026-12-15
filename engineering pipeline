@@ -1,0 +1,18 @@
+ .gitignore                         |  54 [32m+++[m
+ .python-version                    |   1 [32m+[m
+ .vscode/extensions.json            |   6 [32m+[m
+ .vscode/settings.json              |  10 [32m+[m
+ README.md                          | 123 [32m++++++[m
+ analytics/analyses/.gitkeep        |   0
+ analytics/dbt_project.yml          |  18 [32m+[m
+ analytics/macros/.gitkeep          |   0
+ analytics/models/.gitkeep          |   0
+ analytics/profiles.example.yml     |   8 [32m+[m
+ analytics/seeds/.gitkeep           |   0
+ analytics/snapshots/.gitkeep       |   0
+ analytics/tests/.gitkeep           |   0
+ data/.gitkeep                      |   0
+ pyproject.toml                     |  19 [32m+[m
+ src/dbt_duckdb_pipline/__init__.py |   1 [32m+[m
+ uv.lock                            | 849 [32m+++++++++++++++++++++++++++++++++++++[m
+ 17 files changed, 1089 insertions(+)
