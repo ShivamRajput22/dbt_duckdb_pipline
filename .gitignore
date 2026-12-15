@@ -52,3 +52,8 @@ docs/
 .idea/
 .DS_Store
 Thumbs.db
+
+# Data files
+data/
+* duckdb
+logs/
