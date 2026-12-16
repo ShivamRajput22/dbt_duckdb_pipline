@@ -1,4 +1,4 @@
-﻿name: dbt build & publish
+name: dbt build & publish
 
 on:
   push:
@@ -22,7 +22,7 @@ jobs:
         uses: astral-sh/setup-uv@v5
 
       - name: Install dependencies
-        run: uv sync
+        run: uv sync --locked
 
       - name: Download source data
         run: uv run python scripts/download_data.py

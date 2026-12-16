@@ -1,9 +1,0 @@
-
-version: 2
-
-sources:
-  - name: job_postings
-    tables:
-      - name: job_postings
-        config:
-          external_location: '../data/raw/job_postings_*.parquet'

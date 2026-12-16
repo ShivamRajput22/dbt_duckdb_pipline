@@ -23,6 +23,7 @@ htmlcov/
 .aws/
 .dbt/
 profiles.yml
+!analytics/ci/profiles.yml
 *.pem
 *.key
 credentials*.json
