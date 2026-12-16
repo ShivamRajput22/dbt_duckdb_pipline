@@ -54,3 +54,4 @@ models:
         description: "Posting location; the grain."
       - name: job_postings
         description: "Postings counted for the location."
+
