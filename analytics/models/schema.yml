@@ -1,5 +1,4 @@
-
-version: 2
+﻿version: 2
 
 # 1. Source definition
 sources:
@@ -57,13 +56,13 @@ models:
       - name: job_postings
         description: "Postings counted for the location."
 
-      - name: monthly_summary
-        description: "Monthly summary of job postings; one row per month."
+  - name: monthly_summary
+    description: "Monthly summary of job postings; one row per month."
     config:
       persist_docs:
         relation: true
         columns: true
-      columns:
+    columns:
       - name: month
         description: "Year and month of the summary."
         data_tests:
