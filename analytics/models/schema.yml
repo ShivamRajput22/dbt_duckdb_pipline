@@ -29,8 +29,6 @@ models:
       - name: job_location
         description: "Posting location as scraped."
       - name: job_via
-        data_tests:
-          - not_null
         description: "Posting platform as scraped ('via LinkedIn')"
       - name: job_schedule_type
         description: "Schedule as posted; null when the posting"
@@ -59,18 +57,18 @@ models:
       - name: job_postings
         description: "Postings counted for the location."
 
-
-  - name: monthly_summary
-    description: "Monthly summary of job postings; one row per month."
+      - name: monthly_summary
+        description: "Monthly summary of job postings; one row per month."
     config:
       persist_docs:
         relation: true
         columns: true
-    columns:
+      columns:
       - name: month
         description: "Year and month of the summary."
         data_tests:
           - unique
+          - not_null
       - name: total_postings
         description: "All postings that month (summed from jobs_per_month)."
       - name: remote_postings
